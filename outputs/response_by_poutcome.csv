@@ -1,0 +1,4 @@
+poutcome,response_rate,contacts,subscribers
+success,0.6511,1373,894
+failure,0.1423,4252,605
+nonexistent,0.0883,35551,3140

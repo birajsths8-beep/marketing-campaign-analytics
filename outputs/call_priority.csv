@@ -1,0 +1,6 @@
+segment,contacts,response_rate,lift_vs_overall
+Tier 1 — previous campaign was a success,1373,0.6511,5.78
+Tier 2 — student or retired,2593,0.2734,2.43
+Tier 3 — contacted by cellular,26135,0.1474,1.31
+Tier 4 — contacted by telephone,15041,0.0523,0.46
+Tier 5 — previous campaign failed / never contacted,39803,0.0941,0.84

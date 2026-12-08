@@ -1,0 +1,13 @@
+job,response_rate,contacts,subscribers
+student,0.3143,875,275
+retired,0.2526,1718,434
+unemployed,0.142,1014,144
+admin.,0.1297,10419,1351
+management,0.1122,2924,328
+unknown,0.1121,330,37
+technician,0.1083,6739,730
+self-employed,0.1049,1421,149
+housemaid,0.1,1060,106
+entrepreneur,0.0852,1456,124
+services,0.0814,3967,323
+blue-collar,0.069,9253,638
